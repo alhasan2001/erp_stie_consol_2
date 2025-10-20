@@ -1,0 +1,8 @@
+{
+ "db_name": "_0f31573f7b6a99bd",
+ "db_password": "qnfnYcCDlh2Zouds",
+ "db_type": "mariadb",
+ "user_type_doctype_limit": {
+  "employee_self_service": 40
+ }
+}

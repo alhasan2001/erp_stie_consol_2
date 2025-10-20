@@ -1,0 +1,13 @@
+# Ignore logs, caches, and compiled files
+logs/
+sites/assets/
+sites/.bench/
+sites/*/public/
+sites/*/locks/
+sites/*/*.pyc
+env/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+
