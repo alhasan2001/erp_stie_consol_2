@@ -1,0 +1,106 @@
+2025-09-28 11:16:21,353 INFO ipython === bench console session ===
+2025-09-28 11:16:21,353 INFO ipython import frappe
+
+user = frappe.get_doc("User", "alhosen@gmail.com")
+user.new_password = "Test@12345"
+user.save(ignore_permissions=True)
+frappe.db.commit()
+2025-09-28 11:16:21,353 INFO ipython === session end ===
+2025-10-07 13:36:47,284 INFO ipython === bench console session ===
+2025-10-07 13:36:47,293 INFO ipython === session end ===
+2025-10-07 15:08:31,255 INFO ipython === bench console session ===
+2025-10-07 15:08:31,258 INFO ipython import frappe
+
+def create_user():
+    username = "malak123"
+    password = "malak@123"
+    first_name = "Malak"
+
+    # تحقق إن كان المستخدم موجود بالفعل
+    if frappe.db.exists("User", username):
+        print(f"⚠️ المستخدم '{username}' موجود بالفعل.")
+        return
+
+    # إنشاء المستخدم
+    user = frappe.new_doc("User")
+    user.username = username
+    user.first_name = first_name
+    user.email = ""  # يمكن تركه فارغ
+    user.enabled = 1
+    user.send_welcome_email = 0
+    user.new_password = password
+    user.insert(ignore_permissions=True)
+
+    frappe.db.commit()
+    print(f"✅ تم إنشاء المستخدم '{username}' بنجاح.")
+
+# استدعاء الدالة
+create_user()
+2025-10-07 15:08:31,258 INFO ipython import frappe
+
+def create_user():
+    # 1️⃣ تعطيل سياسة كلمة المرور مؤقتًا
+    frappe.db.set_value("System Settings", None, "enable_password_policy", 0)
+    frappe.db.commit()
+    print("🔓 Password policy disabled temporarily.")
+
+    # 2️⃣ بيانات المستخدم الجديد
+    username = "malak123"
+    full_name = "Malak Ali"
+    password = "Malak@123$!"
+    
+    # 3️⃣ تحقق إذا كان المستخدم موجود مسبقًا
+    if frappe.db.exists("User", username):
+        print(f"⚠️ المستخدم '{username}' موجود مسبقًا.")
+        return
+
+    # 4️⃣ إنشاء المستخدم
+    user = frappe.new_doc("User")
+    user.name = username
+    user.email = ""  # بدون بريد
+    user.first_name = full_name
+    user.enabled = 1
+    user.send_welcome_email = 0
+    user.new_password = password
+    user.user_type = "System User"
+    user.insert(ignore_permissions=True)
+    
+    # 5️⃣ حفظ التغييرات
+    frappe.db.commit()
+    print(f"✅ تم إنشاء المستخدم '{username}' بنجاح.\nيمكنك تسجيل الدخول باستخدام اسم المستخدم '{username}' وكلمة المرور '{password}'")
+
+# تنفيذ الدالة
+create_user()
+2025-10-07 15:08:31,258 INFO ipython import frappe
+
+def create_user_with_username():
+    username = "malak123"
+    full_name = "Malak Ali"
+    password = "Malak@123$!"
+    
+    # تحقق إذا كان المستخدم موجود بالفعل
+    if frappe.db.exists("User", f"{username}@local.com"):
+        print(f"⚠️ المستخدم '{username}' موجود مسبقًا.")
+        return
+
+    # إنشاء مستخدم بإيميل وهمي (لأن ERPNext يطلب بريدًا)
+    user = frappe.new_doc("User")
+    user.email = f"{username}@local.com"     # إيميل افتراضي
+    user.first_name = full_name
+    user.enabled = 1
+    user.send_welcome_email = 0
+    user.new_password = password
+    user.user_type = "System User"
+    user.insert(ignore_permissions=True)
+    frappe.db.commit()
+
+    # إعادة تسمية المستخدم ليصبح username بدل البريد
+    frappe.rename_doc("User", f"{username}@local.com", username, force=True)
+    frappe.db.commit()
+
+    print(f"✅ تم إنشاء المستخدم '{username}' بنجاح.\nيمكنك تسجيل الدخول باسم '{username}' وكلمة المرور '{password}'")
+
+# تنفيذ الكود
+create_user_with_username()
+2025-10-07 15:08:31,258 INFO ipython sudo systemctl start redis-server
+2025-10-07 15:08:31,259 INFO ipython === session end ===

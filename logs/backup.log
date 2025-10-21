@@ -1,0 +1,36 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_0f31573f7b6a99bd --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0f31573f7b6a99bd | /usr/bin/gzip >> ./site1.local/private/backups/20250928_120002-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-09-28 12:00:06.407306
+Config  : ./site1.local/private/backups/20250928_120002-site1_local-site_config_backup.json 158.0B
+Database: ./site1.local/private/backups/20250928_120002-site1_local-database.sql.gz         963.1KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_0f31573f7b6a99bd --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0f31573f7b6a99bd | /usr/bin/gzip >> ./site1.local/private/backups/20251006_180004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-06 18:00:11.736044
+Config  : ./site1.local/private/backups/20251006_180004-site1_local-site_config_backup.json 158.0B
+Database: ./site1.local/private/backups/20251006_180004-site1_local-database.sql.gz         968.0KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_0f31573f7b6a99bd --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0f31573f7b6a99bd | /usr/bin/gzip >> ./site1.local/private/backups/20251008_180005-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-08 18:00:14.536795
+Config  : ./site1.local/private/backups/20251008_180005-site1_local-site_config_backup.json 158.0B
+Database: ./site1.local/private/backups/20251008_180005-site1_local-database.sql.gz         967.5KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_0f31573f7b6a99bd --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0f31573f7b6a99bd | /usr/bin/gzip >> ./site1.local/private/backups/20251012_120003-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-12 12:00:07.649555
+Config  : ./site1.local/private/backups/20251012_120003-site1_local-site_config_backup.json 158.0B
+Database: ./site1.local/private/backups/20251012_120003-site1_local-database.sql.gz         974.5KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_0f31573f7b6a99bd --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0f31573f7b6a99bd | /usr/bin/gzip >> ./site1.local/private/backups/20251015_120003-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-15 12:00:07.765222
+Config  : ./site1.local/private/backups/20251015_120003-site1_local-site_config_backup.json 158.0B
+Database: ./site1.local/private/backups/20251015_120003-site1_local-database.sql.gz         978.8KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_0f31573f7b6a99bd --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0f31573f7b6a99bd | /usr/bin/gzip >> ./site1.local/private/backups/20251020_120003-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-20 12:00:07.392630
+Config  : ./site1.local/private/backups/20251020_120003-site1_local-site_config_backup.json 158.0B
+Database: ./site1.local/private/backups/20251020_120003-site1_local-database.sql.gz         983.8KiB
+Backup for Site site1.local has been successfully completed

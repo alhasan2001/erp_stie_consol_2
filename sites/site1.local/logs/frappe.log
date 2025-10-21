@@ -1,0 +1,9 @@
+2025-09-28 11:02:16,438 ERROR frappe New Exception collected in error log
+Site: site1.local
+Form Dict: {'user': 'alhosen@gmail.com', 'cmd': 'frappe.core.doctype.user.user.reset_password'}
+2025-10-07 13:29:20,070 ERROR frappe New Exception collected in error log
+Site: site1.local
+Form Dict: {'cmd': 'frappe.core.doctype.user.user.has_email_account'}
+2025-10-07 15:24:38,001 ERROR frappe New Exception collected in error log
+Site: site1.local
+Form Dict: {'user': 'helal@gmail.com', 'cmd': 'frappe.core.doctype.user.user.reset_password'}
